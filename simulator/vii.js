@@ -47,7 +47,7 @@
 
     // Geometry:
     defaultCols: 240,
-    defaultRows: 150,
+    defaultRows: 160,
     defaultCellSize: 3,
 
     // URLs:
@@ -112,6 +112,10 @@
         {
           aliveLabels: ['Yellow', 'Red'],
           alive: ['#ffc20a', '#dc3220'],
+        },
+        {
+          aliveLabels: ['Orange', 'Blue'],
+          alive:       ['#e66100', '#0c7bdc'],
         },
         {
           aliveLabels: ['Bright', 'Not So Bright'],
